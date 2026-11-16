@@ -19,9 +19,9 @@ print(palabra,"tiene", nA, "letras 'a'")
 
 n10 = 0
 notas = [[6,6,7,10,9],[10,7,6,7,7],[5,5,10,7,10]]
-for i in range(len(notas)):
-    for j in range(len(notas[i])):
-        if notas[i][j] == 10:
+for i in notas:
+    for j in i:
+        if j == 10:
             n10 += 1
 
 print("Hay", n10, "notas de 10")   
