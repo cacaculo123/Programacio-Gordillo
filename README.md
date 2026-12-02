@@ -7,3 +7,6 @@ Classe - 1rD
 Modalitat - Tecnologic
 
 Presentacio:
+Me gusta programar 😊😊😊
+
+<span style="color: green">
